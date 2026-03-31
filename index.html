@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etienne Beucherie | IESEG Project</title>
+    <style>
+        html { scroll-behavior: smooth; }
+        :root {
+            --primary: #737be4; 
+            --text-dark: #000000;
+            --text-gray: #4b5563;
+            --shadow: 0 10px 25px rgba(0,0,0,0.1);
+            --radius: 12px;
+        }
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            margin: 0; padding: 0;
+            background-color: #fcfcfc;
+            color: var(--text-dark);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('ieseg-bg.jpg'); 
+            background-size: cover; background-position: center;
+            display: flex; flex-direction: column; justify-content: center;
+            padding: 0 10%; color: white;
+        }
+        .hero h1 { font-size: 3.5rem; margin-bottom: 10px; }
+        .btn-apply {
+            background-color: var(--primary); color: white;
+            padding: 15px 35px; border-radius: 5px;
+            text-decoration: none; display: inline-block;
+            font-weight: bold; width: fit-content;
+        }
+
+        /* Container */
+        .container { max-width: 1000px; margin: 50px auto; padding: 20px; }
+        .section-title { font-size: 1.8rem; margin-top: 40px; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        
+        /* UI Elements */
+        .avatar { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; }
+        .btn-submit { background-color: var(--primary); color: white; padding: 12px 30px; border: none; border-radius: 6px; }
+        .cards-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 20px; }
+        .ui-card { background: white; border-radius: var(--radius); box-shadow: var(--shadow); padding: 20px; display: flex; align-items: center; justify-content: space-between; }
+        .card-img { width: 120px; height: 120px; border-radius: 10px; object-fit: cover; }
+        .card-label { font-size: 1.5rem; font-weight: bold; }
+
+        /* Style de l'Iframe pour le Formulaire */
+        .typeform-container {
+            width: 100%;
+            height: 600px;
+            border: none;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-top: 20px;
+            box-shadow: var(--shadow);
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1>Go learn more about IESEG</h1>
+        <p>IESEG SCHOOL OF MANAGEMENT</p>
+        <a href="#typeform-section" class="btn-apply">Apply now</a>
+    </section>
+
+    <div class="container">
+        <h2 class="section-title">1. Container</h2>
+        <p>System designed by Etienne Beucherie.</p>
+
+        <h2 class="section-title">2. Avatar</h2>
+        <img src="ma-pp.jpg" alt="Profile" class="avatar">
+
+        <h2 class="section-title">3. Button</h2>
+        <button class="btn-submit">Submit</button>
+
+        <h2 class="section-title">4. Card</h2>
+        <div class="cards-grid">
+            <div class="ui-card">
+                <img src="paris.jpg" alt="Paris" class="card-img">
+                <span class="card-label">Paris</span>
+            </div>
+            <div class="ui-card">
+                <img src="lille.jpg" alt="Lille" class="card-img">
+                <span class="card-label">Lille</span>
+            </div>
+        </div>
+
+        <div id="typeform-section">
+            <h2 class="section-title">5. Apply to Le Wagon</h2>
+            <iframe 
+                src="https://form.typeform.com/to/UPXaARXt" 
+                class="typeform-container"
+                allow="camera; microphone; autoplay; encrypted-media;"
+            ></iframe>
+        </div>
+    </div>
+
+</body>
+</html>
